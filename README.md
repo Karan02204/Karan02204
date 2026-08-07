@@ -67,28 +67,34 @@ const karan = {
 
 <br/>
 
-## 🚀 What I'm Building
+## 🎮 Contribution Animations
 
-> Here are a few highlights from my work — from DSA grinders to full-stack & DevOps experiments.
+<div align="center">
+  <img alt="matrix digital rain" src="https://raw.githubusercontent.com/Karan02204/Karan02204/main/assets/matrix-rain.svg" width="100%" />
+</div>
 
-| 📦 Project | 🧩 Tech | ✨ Description |
-| :--------: | :-----: | :------------ |
-| **LeetCode-Problems** | C++ | A collection of LeetCode questions to ace the coding interview 🧠 |
-| **GFG-Problems** | C++ | Solutions to various GeeksforGeeks problems 📚 |
-| **AI-History-Quiz-Chatbot** | JavaScript | Interactive AI-powered history quiz bot 🤖 |
-| **kspdb-fault-locator** | TypeScript | Fault locating tool built with TypeScript 🛠️ |
-| **HanumanVerse** | TypeScript | A devotional-themed experience 🕉️ |
-| **Recipe-Website** | HTML/CSS | Clean recipe browsing UI 🍳 |
-| **Portfolio** | TypeScript | Personal portfolio & showcase ✨ |
-| **jenkins-cicd-project** | JavaScript | End-to-end CI/CD pipeline practice ⚙️ |
-| **GithubActions_aws** | HTML | GitHub Actions + AWS deployment flow ☁️ |
+> My contributions, but make it a game — a snake that eats my grid 🐍 and a hungry Pac-Man 👻.
+> <br/>*(These update automatically every day via GitHub Actions — no manual work needed!)*
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Karan02204&repo=Leetcode-Problems&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Karan02204&repo=AI-History-Quiz-Chatbot&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Karan02204&repo=GFG-Problems&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Karan02204&repo=Portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</p>
+### 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Karan02204/Karan02204/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Karan02204/Karan02204/output/github-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Karan02204/Karan02204/output/github-snake.svg" />
+</picture>
+</div>
+
+### 👾 Pac-Man Contribution Graph
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Karan02204/Karan02204/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Karan02204/Karan02204/output/pacman-contribution-graph.svg" />
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Karan02204/Karan02204/output/pacman-contribution-graph.svg" />
+</picture>
+</div>
 
 <br/>
 
